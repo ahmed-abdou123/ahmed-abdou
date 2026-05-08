@@ -1,0 +1,11 @@
+{
+  "name": "e-business",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace backend & npm run dev --workspace frontend"
+  }
+}
